@@ -69,8 +69,6 @@ photo-journal-mini/
 
 - Node.js 18+
 - npm hoặc yarn
-- Android Studio (cho Android)
-- Xcode (cho iOS - chỉ trên macOS)
 
 ### 1. Clone và cài đặt dependencies
 
@@ -93,36 +91,6 @@ npm run dev
 npm run build
 npm run preview
 ```
-
-### 4. Chạy trên Android
-
-```bash
-
-# Hoặc thủ công
-npm run build
-npx cap add android
-npx cap sync android
-npx cap open android
-```
-
-### 5. Chạy trên iOS
-
-```bash
-# Build và setup iOS (một lần duy nhất)
-npm run ios
-
-# Hoặc thủ công
-npm run build
-npx cap add ios
-npx cap sync ios
-npx cap open ios
-```
-
-Trong Xcode:
-
-1. Connect iOS device hoặc start simulator
-2. Setup signing certificate
-3. Click "Run" để build và install app
 
 ## 📱 Hướng dẫn sử dụng
 
@@ -287,25 +255,3 @@ const {
 ## 📄 License
 
 Distributed under the MIT License. See `LICENSE` for more information.
-
-## 🙋‍♂️ Support
-
-- 📧 Email: support@photojournal.com
-- 🐛 Issues: [GitHub Issues](https://github.com/username/photo-journal-mini/issues)
-- 📖 Docs: [Documentation](https://github.com/username/photo-journal-mini/wiki)
-
-## 🎯 Roadmap
-
-- [ ] 🌙 Dark/Light theme toggle
-- [ ] 📱 PWA features (offline support)
-- [ ] ☁️ Cloud backup integration
-- [ ] 🏷️ Tags và categories
-- [ ] 📊 Advanced analytics
-- [ ] 🔄 Import/Export functionality
-- [ ] 🎨 Photo filters và editing
-- [ ] 📍 Location metadata
-- [ ] 🔐 Password protection
-
----
-
-**Made with ❤️ using React + Vite + Capacitor**
