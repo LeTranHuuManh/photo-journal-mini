@@ -1,0 +1,44 @@
+{
+  "name": "photo-journal-mini",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Mini Photo Journal app with React + Vite + Capacitor",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "android": "npm run build && npx cap add android && npx cap sync android && npx cap open android",
+    "ios": "npm run build && npx cap add ios && npx cap sync ios && npx cap open ios",
+    "sync": "npx cap sync"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.20.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/camera": "^6.1.2",
+    "@capacitor/filesystem": "^6.0.3",
+    "@capacitor/preferences": "^6.0.3",
+    "@capacitor/share": "^6.0.3",
+    "lucide-react": "^0.446.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.1.1",
+    "vite": "^5.0.0",
+    "@capacitor/cli": "^6.0.0",
+    "typescript": "^5.2.0"
+  },
+  "keywords": [
+    "react",
+    "vite",
+    "capacitor",
+    "photo-journal",
+    "camera",
+    "mobile"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
